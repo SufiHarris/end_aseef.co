@@ -1,0 +1,217 @@
+.elementor-28909 .elementor-element.elementor-element-bf00679{--display:flex;--gap:0px 0px;--row-gap:0px;--column-gap:0px;border-style:none;--border-style:none;--border-radius:24px 24px 24px 24px;box-shadow:0px 6px 32px 0px rgba(0, 0, 0, 0.12);--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:40px;--padding-left:0px;--padding-right:0px;}.elementor-28909 .elementor-element.elementor-element-bf00679:not(.elementor-motion-effects-element-type-background), .elementor-28909 .elementor-element.elementor-element-bf00679 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#FFFFFF;}.elementor-28909 .elementor-element.elementor-element-bf00679.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-28909 .elementor-element.elementor-element-724eb25 > .elementor-widget-container{background-color:#FFFFFF;margin:0px 0px 0px 0px;padding:0px 40px 0px 40px;}#elementor-popup-modal-28909{background-color:rgba(0,0,0,.8);justify-content:center;align-items:center;pointer-events:all;}#elementor-popup-modal-28909 .dialog-message{width:640px;height:auto;}#elementor-popup-modal-28909 .dialog-close-button{display:flex;}#elementor-popup-modal-28909 .dialog-widget-content{box-shadow:2px 8px 23px 3px rgba(0,0,0,0.2);}@media(max-width:767px){.elementor-28909 .elementor-element.elementor-element-bf00679{--flex-direction:column;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:center;}}/* Start custom CSS for shortcode, class: .elementor-element-724eb25 *//* === SERVICE BUTTON STYLE CHECKBOXES === */
+#checkbox-1 .forminator-field {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+  
+}
+
+/* Hide Forminator's default checkbox box */
+#checkbox-1 .forminator-checkbox-box {
+  display: none !important;
+}
+
+/* Base button style */
+#checkbox-1 .forminator-checkbox {
+  position: relative;
+  display: inline-block;
+  background: #fff;
+  color: #1a1a1a;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 50px;
+  
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-align: center;
+  user-select: none;
+}
+
+/* On hover */
+#checkbox-1 .forminator-checkbox:hover {
+  border-color: #2151f5;
+  color: #2151f5;
+}
+
+/* When selected (checked) */
+#checkbox-1 input[type="checkbox"]:checked + .forminator-checkbox-box + .forminator-checkbox-label,
+#checkbox-1 input[type="checkbox"]:checked + .forminator-checkbox-box,
+#checkbox-1 input[type="checkbox"]:checked + .forminator-checkbox-box + .forminator-checkbox-label:before {
+  color: #fff;
+}
+
+#checkbox-1 input[type="checkbox"]:checked + .forminator-checkbox-box + .forminator-checkbox-label {
+  background-color: #2151f5;
+  border-color: #2151f5;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(33, 81, 245, 0.25);
+  border-radius: 50px;
+  
+}
+
+/* Match label shape when checked */
+#checkbox-1 input[type="checkbox"]:checked + .forminator-checkbox-box + .forminator-checkbox-label {
+  transition: all 0.25s ease;
+}
+
+/* Remove default spacing */
+#checkbox-1 .forminator-checkbox-label {
+  display: inline-block;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 50px;
+  background: #fff;
+  padding: 10px 26px;
+  transition: all 0.25s ease;
+}
+
+/* When input is focused (accessibility) */
+#checkbox-1 input[type="checkbox"]:focus + .forminator-checkbox-box + .forminator-checkbox-label {
+  outline: 2px solid #2151f5;
+  outline-offset: 3px;
+}
+.forminator-progress-label{
+display: none !important;
+
+}
+.forminator-progress-bar{
+    margin: 0px !important;
+}
+.forminator-checkbox-label{
+    margin: 0px !important;
+}
+.forminator-checkbox{
+    margin: 0px !important;
+}
+.forminator-row{
+    margin-bottom: 14px !important;
+}
+.forminator-textarea{
+
+    border-radius: 12px !important;
+border: 1px solid rgba(0, 0, 0, 0.12) !important;
+
+background: #FFF;
+padding: 16px 10px 16px 22px !important;
+}
+#textarea-1 forminator-textarea::placeholder {
+  color: rgba(0, 0, 0, 0.56);
+
+font-family: "Helvetica Neue" !important;
+font-size: 16px !important;
+font-style: normal;
+font-weight: 400;
+line-height: 24px; 
+letter-spacing: -0.16px;
+}
+.forminator-button-next{
+        display: flex !important;
+    width: 178px !important;
+    height: 56px !important;
+    padding: 10px 20px !important; 
+    justify-content: center;
+    align-items: center;
+    border-radius: 999px !important;
+    background: #054AFF!important;
+    color: #FFF !important;
+    text-align: center !important;
+
+    font-family: "Helvetica Neue";
+    font-size: 18px!important;
+    font-style: normal !important;
+    font-weight: 700 !important;
+    line-height: 26px !important;
+    letter-spacing: -0.36px !important;
+}
+.forminator-pagination-footer{
+margin-top: 42px !important;
+    justify-content: start !important;
+    gap:20px;
+}
+#forminator-module-27355 .forminator-label {
+  font-family: 'Helvetica Neue', sans-serif !important;
+  color: rgba(0, 0, 0, 0.80) !important;
+  font-size: 16px !important;
+  font-style: normal !important;
+  font-weight: 500 !important;
+  line-height: 28px !important; /* 175% */
+  letter-spacing: -0.16px !important;
+}
+#forminator-module-27355 input.forminator-input {
+  display: flex;
+  width: 305px;
+  height: 56px;
+  padding: 10px 10px 10px 22px;
+  align-items: center;
+  gap: 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: #FFF;
+  font-family: 'Sora', sans-serif !important;
+  font-size: 16px;
+  font-weight: 500;
+  color: #151844;
+}
+.forminator-button-back{
+    color: #333;
+ 
+
+font-family: "Helvetica Neue";
+font-size: 18px !important;
+font-style: normal !important;
+font-weight: 500 !important;
+line-height: 26px !important; 
+letter-spacing: -0.36px !important;
+border-radius: 999px !important ;
+border: 1px solid #696969 !important;
+width: 178px !important;
+height: 56px !important;
+padding: 10px 20px !important;
+background: #fff !important;
+transition: none !important;
+}
+.forminator-button-back:hover,
+.forminator-button-back:focus,
+.forminator-button-back:active {
+  background: #fff !important;
+  color: #333 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+.forminator-button-submit{
+    border-radius: 999px !important;
+background: #054AFF !important;
+width: 259px !important; 
+height: 56px !important;
+padding: 10px 20px !important;
+color: #FFF !important;
+
+text-align: center;
+
+font-family: "Helvetica Neue";
+font-size: 18px !important;
+font-style: normal;
+font-weight: 700 !important;
+line-height: 26px !important;
+letter-spacing: -0.36px !important;
+    margin-left: 20px;
+    
+}
+#forminator-submit {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px; /* space between text and icon */
+}
+
+
+#forminator-submit::after {
+  content: "";
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background: url('https://aseef.co/wp-content/uploads/2025/08/Union-1.svg') no-repeat center / contain;
+}/* End custom CSS */
